@@ -1,0 +1,15 @@
+C:\Proyectos\Vacante\Scrummers\PruebaTecnica\EcommerceMicroservices\OrderService.Application\bin\Debug\net9.0\OrderService.Application.deps.json
+C:\Proyectos\Vacante\Scrummers\PruebaTecnica\EcommerceMicroservices\OrderService.Application\bin\Debug\net9.0\OrderService.Application.dll
+C:\Proyectos\Vacante\Scrummers\PruebaTecnica\EcommerceMicroservices\OrderService.Application\bin\Debug\net9.0\OrderService.Application.pdb
+C:\Proyectos\Vacante\Scrummers\PruebaTecnica\EcommerceMicroservices\OrderService.Application\bin\Debug\net9.0\OrderService.Domain.dll
+C:\Proyectos\Vacante\Scrummers\PruebaTecnica\EcommerceMicroservices\OrderService.Application\bin\Debug\net9.0\OrderService.Domain.pdb
+C:\Proyectos\Vacante\Scrummers\PruebaTecnica\EcommerceMicroservices\OrderService.Application\obj\Debug\net9.0\OrderService.Application.csproj.AssemblyReference.cache
+C:\Proyectos\Vacante\Scrummers\PruebaTecnica\EcommerceMicroservices\OrderService.Application\obj\Debug\net9.0\OrderService.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Proyectos\Vacante\Scrummers\PruebaTecnica\EcommerceMicroservices\OrderService.Application\obj\Debug\net9.0\OrderService.Application.AssemblyInfoInputs.cache
+C:\Proyectos\Vacante\Scrummers\PruebaTecnica\EcommerceMicroservices\OrderService.Application\obj\Debug\net9.0\OrderService.Application.AssemblyInfo.cs
+C:\Proyectos\Vacante\Scrummers\PruebaTecnica\EcommerceMicroservices\OrderService.Application\obj\Debug\net9.0\OrderService.Application.csproj.CoreCompileInputs.cache
+C:\Proyectos\Vacante\Scrummers\PruebaTecnica\EcommerceMicroservices\OrderService.Application\obj\Debug\net9.0\OrderSer.7EAAA39B.Up2Date
+C:\Proyectos\Vacante\Scrummers\PruebaTecnica\EcommerceMicroservices\OrderService.Application\obj\Debug\net9.0\OrderService.Application.dll
+C:\Proyectos\Vacante\Scrummers\PruebaTecnica\EcommerceMicroservices\OrderService.Application\obj\Debug\net9.0\refint\OrderService.Application.dll
+C:\Proyectos\Vacante\Scrummers\PruebaTecnica\EcommerceMicroservices\OrderService.Application\obj\Debug\net9.0\OrderService.Application.pdb
+C:\Proyectos\Vacante\Scrummers\PruebaTecnica\EcommerceMicroservices\OrderService.Application\obj\Debug\net9.0\ref\OrderService.Application.dll
